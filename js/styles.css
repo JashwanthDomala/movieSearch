@@ -1,0 +1,28 @@
+body{
+    background-color: #2E1F26;
+}
+.header{
+    align-self: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+#title{
+    color:#c87740 ;
+    padding: 5px 10px;
+    border: 2px solid #c87740;
+    border-radius: 5px;
+}
+.card{
+    background-color: #c87740;
+    color: #2E1F26;
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+    font-weight: 700;
+}
+button{
+    border: #c87740;
+    background-color: #c87740;
+    color: #2E1F26;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
